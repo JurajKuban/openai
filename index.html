@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="sk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tlačidlo s upozornením</title>
+  </head>
+  <body>
+    <button id="upozornenieBtn">Klikni ma</button>
+
+    <script>
+      const button = document.getElementById('upozornenieBtn');
+      button.addEventListener('click', () => {
+        alert('Toto je upozornenie po kliknutí na tlačidlo!');
+      });
+    </script>
+  </body>
+</html>
